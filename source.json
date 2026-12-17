@@ -61,6 +61,15 @@
       "tintColor": "27977E",
       "versions": [
         {
+          "version": "48.2.1",
+          "buildVersion": "482035",
+          "date": "2026-12-17",
+          "localizedDescription": "Preview 2 delays gesture setup until after app activation to address a startup crash. Based on TikTok 48.2.0. Untested on device. The base IPA is unverified. Avoid entering credentials.",
+          "downloadURL": "https://github.com/Durkyee/DriftSource/releases/download/native-48.2.0-preview2/Drift-Native-48.2.0-preview2.ipa",
+          "size": 542691146,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "48.2.0",
           "buildVersion": "482034",
           "date": "2026-12-17",
@@ -70,11 +79,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "48.2.0",
+      "version": "48.2.1",
       "versionDate": "2026-12-17",
-      "versionDescription": "Experimental preview based on a third-party TikTok IPA from decrypt.day. Authenticity unverified. Avoid entering credentials. Hold two fingers for 0.65 seconds for Instant UI and manual phrase and mention copying. Extensions omitted.",
-      "downloadURL": "https://github.com/Durkyee/DriftSource/releases/download/native-48.2.0-preview1/Drift-Native-48.2.0-preview1.ipa",
-      "size": 542691529,
+      "versionDescription": "Preview 2 delays gesture setup until after app activation to address a startup crash. Based on TikTok 48.2.0. Untested on device. The base IPA is unverified. Avoid entering credentials.",
+      "downloadURL": "https://github.com/Durkyee/DriftSource/releases/download/native-48.2.0-preview2/Drift-Native-48.2.0-preview2.ipa",
+      "size": 542691146,
       "appPermissions": {
         "entitlements": [
           "aps-environment",
