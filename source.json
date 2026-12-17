@@ -15,6 +15,15 @@
       "tintColor": "27977E",
       "versions": [
         {
+          "version": "0.2.3",
+          "buildVersion": "5",
+          "date": "2026-12-17",
+          "localizedDescription": "Reserves executable header space for signing and loading. The standalone SideStore launch issue remains under investigation.",
+          "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.3.ipa",
+          "size": 51265,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.2",
           "buildVersion": "4",
           "date": "2026-12-17",
@@ -24,11 +33,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.2.2",
+      "version": "0.2.3",
       "versionDate": "2026-12-17",
-      "versionDescription": "Diagnostic startup screen with a choice of standard or plain web mode. Test build.",
-      "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.2.ipa",
-      "size": 51194,
+      "versionDescription": "Reserves executable header space for signing and loading. The standalone SideStore launch issue remains under investigation.",
+      "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.3.ipa",
+      "size": 51265,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
