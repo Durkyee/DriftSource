@@ -15,6 +15,15 @@
       "tintColor": "27977E",
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "6",
+          "date": "2026-12-17",
+          "localizedDescription": "Rebuilt with LLVM to address iOS launch error 85. Experimental build.",
+          "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.4.ipa",
+          "size": 52214,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.3",
           "buildVersion": "5",
           "date": "2026-12-17",
@@ -33,11 +42,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.2.3",
+      "version": "0.2.4",
       "versionDate": "2026-12-17",
-      "versionDescription": "Reserves executable header space for signing and loading. The standalone SideStore launch issue remains under investigation.",
-      "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.3.ipa",
-      "size": 51265,
+      "versionDescription": "Rebuilt with LLVM to address iOS launch error 85. Experimental build.",
+      "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.4.ipa",
+      "size": 52214,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
