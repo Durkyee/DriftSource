@@ -1,0 +1,39 @@
+{
+  "name": "Drift",
+  "identifier": "io.durkyee.drift.source",
+  "sourceURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/source.json",
+  "subtitle": "Drift for iPhone",
+  "iconURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/AppIcon.png",
+  "tintColor": "27977E",
+  "apps": [
+    {
+      "name": "Drift",
+      "bundleIdentifier": "io.durkyee.drift",
+      "developerName": "Durkyee",
+      "localizedDescription": "An independent TikTok web viewer with local feed controls. Experimental iPhone build.",
+      "iconURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/AppIcon.png",
+      "tintColor": "27977E",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "buildVersion": "4",
+          "date": "2026-12-17",
+          "localizedDescription": "Diagnostic startup screen with a choice of standard or plain web mode. Test build.",
+          "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.2.ipa",
+          "size": 51194,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.2.2",
+      "versionDate": "2026-12-17",
+      "versionDescription": "Diagnostic startup screen with a choice of standard or plain web mode. Test build.",
+      "downloadURL": "https://raw.githubusercontent.com/Durkyee/DriftSource/main/Drift-0.2.2.ipa",
+      "size": 51194,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
